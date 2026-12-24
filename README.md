@@ -16,3 +16,5 @@ Untracked files:
 ```
 
 [Tabliss for Safari](https://github.com/Anoerak/Tabliss_Safari_Extension) · [git-companion](https://github.com/Anoerak/git-companion) · [LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-p-48717074/)
+
+The previous version of this profile is kept in [archive](archive/README-2024.md).
