@@ -101,11 +101,22 @@ class Me implements Goals
 
 ## `$ git remote -v`
 
-| Project | What it is | State |
-|---|---|---|
-| [Git Atlas](https://github.com/Anoerak/git-atlas) | A Git client built around the commit graph, for VS Code, macOS and Linux | going public soon |
-| [Tabliss for Safari](https://github.com/Anoerak/Tabliss_Safari_Extension) | The Tabliss new tab page as a Safari extension | public |
-| [git-companion](https://github.com/Anoerak/git-companion) | Branch and commit naming from the terminal | public |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Anoerak/git-atlas"><img src="assets/covers/cover-git-atlas.png" alt="Git Atlas: a Git client built around the commit graph. Going public soon"></a></td>
+<td width="50%"><a href="https://github.com/Anoerak/Tabliss_Safari_Extension"><img src="assets/covers/cover-Tabliss_Safari_Extension.png" alt="Tabliss for Safari: the new tab page as a Safari extension"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Anoerak/git-companion"><img src="assets/covers/cover-git-companion.png" alt="git-companion: branch and commit naming from the terminal"></a></td>
+<td width="50%"><a href="https://github.com/Anoerak/DevMap"><img src="assets/covers/cover-DevMap.png" alt="DevMap: a map of developers open to work"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Anoerak/fortune_quotes"><img src="assets/covers/cover-fortune_quotes.png" alt="fortune_quotes: random quotes for your terminal"></a></td>
+<td width="50%"><a href="https://github.com/Anoerak/Anoerak"><img src="assets/covers/cover-Anoerak.png" alt="This profile: a life as a commit graph, add your own commit"></a></td>
+</tr>
+</table>
+
+<sub>Git Atlas is still private while I get it ready.</sub>
 
 ---
 
