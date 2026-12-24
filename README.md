@@ -116,4 +116,4 @@ class Me implements Goals
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-p-48717074/) · [Previous version of this profile](archive/README-2024.md)
+[LinkedIn](https://www.linkedin.com/in/s%C3%A9bastien-p-48717074/)
