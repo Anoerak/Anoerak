@@ -1,0 +1,16 @@
+name: Commit to my graph
+description: Leave a short commit message on the profile
+title: 'commit: '
+labels: [guestbook]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write your commit message **in the title**, after `commit:` (34 characters at most).
+        It appears on the graph with your GitHub username once I approve it.
+  - type: checkboxes
+    attributes:
+      label: Before you push
+      options:
+        - label: I am happy for this message and my username to be shown publicly.
+          required: true
