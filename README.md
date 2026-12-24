@@ -3,6 +3,8 @@
   <img alt="Sébastien's life as a git log: freight and logistics in 2002, yoga from 2012, code from 2021, full-stack developer in 2024, Git Atlas in 2026" src="assets/history-light.svg" width="640">
 </picture>
 
+**[Commit to my graph](https://github.com/Anoerak/Anoerak/issues/new?template=guestbook.yml)**: leave a short message and it joins the `guests` branch once I approve it.
+
 ```console
 $ git status
 On branch main, somewhere in Sweden
@@ -14,11 +16,6 @@ Changes not yet committed:
 Untracked files:
     whatever 2030 brings
 ```
-
-![60% of the time, works every time](https://img.shields.io/badge/60%20percent%20of%20the%20time-Works%20every%20time-green?style=for-the-badge&logo=github)
-![Built with Grammas recipe](https://img.shields.io/badge/built%20with-grammas%20Recipe-red?style=for-the-badge&logo=iconjar)
-![Uses HTML5](https://img.shields.io/badge/uses-HTML5-E34F26?style=for-the-badge&logo=html5)
-![Uses CSS3](https://img.shields.io/badge/uses-CSS3-1572B6?style=for-the-badge&logo=css3)
 
 Hi, Sébastien here. Full-stack developer at [DynamicSource AB](https://www.dynamicsource.se), studied at [OpenClassrooms](https://openclassrooms.com/).
 
@@ -104,15 +101,12 @@ class Me implements Goals
 
 ## `$ git remote -v`
 
-**Git Atlas**, a Git client built around the commit graph, for VS Code, macOS and Linux. *Going public soon.*
-
-## `$ git shortlog --summary`
-
-<p>
-  <img src="https://github-readme-stats-git-main-anoerak.vercel.app/api?username=Anoerak&count_private=true&show_icons=true&theme=vision-friendly-dark" alt="GitHub statistics" height="165">
-  <img src="https://github-readme-stats-git-main-anoerak.vercel.app/api/top-langs/?username=Anoerak&layout=compact&langs_count=8&hide=html&theme=vision-friendly-dark" alt="Most used languages" height="165">
-  <img src="https://streak-stats.demolab.com?user=Anoerak&theme=vision-friendly-dark&mode=weekly" alt="Contribution streak" height="165">
-</p>
+| Project | What it is | State |
+|---|---|---|
+| **Git Atlas** | A Git client built around the commit graph, for VS Code, macOS and Linux | going public soon |
+| **JARVIS** | A local-first, voice-enabled AI cockpit | in the workshop |
+| [Tabliss for Safari](https://github.com/Anoerak/Tabliss_Safari_Extension) | The Tabliss new tab page as a Safari extension | public |
+| [git-companion](https://github.com/Anoerak/git-companion) | Branch and commit naming from the terminal | public |
 
 ---
 
