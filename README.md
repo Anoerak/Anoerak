@@ -27,10 +27,10 @@ Hi, Sébastien here. Full-stack developer at [DynamicSource AB](https://www.dyna
 ```ini
 user.name        = Anørak (Sébastien)
 user.pronouns    = he | his
-user.languages   = HTML5, Twig, CSS3, SCSS, JavaScript, PHP, MySQL
-user.frameworks  = Vue.js, Svelte, Solid.js, Symfony, Foundation
-user.libraries   = React, Redux, Bootstrap, Bulma, Chart.js, Recharts, Mapbox GL, PixiJS
-core.learning    = PHPUnit, Docker, Kubernetes, Ansible
+user.languages   = TypeScript, JavaScript, PHP, Twig, Swift, Rust, Bash, MySQL
+user.frameworks  = Symfony, React
+core.learning    = AI agent workflows, Rust and the Linux desktop,
+                   Docker, Kubernetes, Ansible, CesiumJS
 ```
 
 ## `$ git show` the long version
@@ -38,19 +38,19 @@ core.learning    = PHPUnit, Docker, Kubernetes, Ansible
 <details>
 <summary><b>2002 to 2016</b>: freight and logistics</summary>
 
-A long career in logistics and sales for several French freight companies, such as STG, STEF and MADRIAS.
+Logistics and sales for French freight companies.
 </details>
 
 <details>
 <summary><b>2016 to 2018</b>: yoga teacher</summary>
 
-Two years as a yoga teacher based in St. Louis, MO, USA.
+Teaching yoga in the USA.
 </details>
 
 <details>
 <summary><b>2018 to 2022</b>: sales manager</summary>
 
-Four years as France sales manager for a veterinary laboratory.
+France sales manager for a veterinary laboratory.
 </details>
 
 <details>
@@ -62,24 +62,10 @@ In 2022 I quit my job for a second programme, as an advanced JavaScript and Reac
 </details>
 
 <details>
-<summary><b>2024</b>: Stockholm calling</summary>
+<summary><b>2024</b>: Stockholm</summary>
 
-My first job as a full-stack developer, for a company based in Stockholm. The company, the position and the team: everything is perfect to me, and I have high hopes for the future.
+Joined DynamicSource AB as a full-stack developer.
 </details>
-
-## `$ git branch --list 'learning/*'`
-
-```text
-  learning/laminas
-  learning/foundation
-  learning/docker
-  learning/openstack
-  learning/kubernetes
-  learning/ansible
-  learning/react-next-solid
-  learning/svelte-and-pixijs
-* learning/secret-personal-project
-```
 
 ## `$ cat GOALS.php`
 
@@ -90,19 +76,19 @@ namespace App\Anorak;
 
 class Me implements Goals
 {
-    public function gotAJob(): array
+    public function build(): string
     {
-        return [
-            'company'  => 'DynamicSource AB',
-            'position' => 'I love what I do and intend getting better at it',
-            'salary'   => 'As always, balance',
-        ];
+        return 'Developer tools that feel native, and keep getting better at the craft.';
     }
 
-    public function enjoyMyFamily(): string
+    public function share(): string
     {
-        return 'A father since October 2022, I want to see my son grow up. '
-             . 'COVID-19 taught us we don\'t need to commute to do what we can do from home.';
+        return 'Ship Git Atlas in the open, and give back to Linux and Omarchy.';
+    }
+
+    public function balance(): string
+    {
+        return 'Love the work, work from home, and be a dad.';
     }
 }
 ```
@@ -111,25 +97,14 @@ class Me implements Goals
 
 | | |
 |---|---|
-| **Yoga** | Practising since 2012, at least 3 times a week. AcroYoga teacher on Tuesday evenings |
-| **Hiking** | Once a week, somewhere different when possible, as family time |
-| **Video games** | Since the family's first Amstrad 6128+. Console first, PC since 2021: DayZ, The Last of Us, Hunt: Showdown, Assassin's Creed |
-| **Server mods** | Helping the French DayZ server *Les Imparfaits*: 3D modelling, some C++ and community management |
-| **Travel** | Meeting people and new ways of life, and sharing that with my son |
-| **Music** | Guitar and accordion, country and pop rock |
+| **Sport and hiking** | Out walking whenever I can |
+| **Yoga** | Since 2012, now and then |
+| **Linux** | Tinkering with my desktop |
+| **Video games** | DayZ, The Last of Us, Hunt: Showdown, Assassin's Creed |
 
-## `$ git remote -v` things I built
+## `$ git remote -v`
 
-| Project | What it is |
-|---|---|
-| [Tabliss for Safari](https://github.com/Anoerak/Tabliss_Safari_Extension) | The Tabliss new tab page as a Safari extension |
-| [git-companion](https://github.com/Anoerak/git-companion) | Branch and commit naming from the terminal |
-| [DevMap](https://github.com/Anoerak/DevMap) | A map of developers open to work, with Svelte and Symfony |
-| [ToDo-Co](https://github.com/Anoerak/ToDo-Co) | A Symfony 3 to 6 upgrade with React, Turbo and PHPUnit |
-| [SnowTricks](https://github.com/Anoerak/SnowTricks) | A Symfony 6 project with database management |
-| [Analytics dashboard](https://github.com/Anoerak/Anoerak_P12_23092022) | A React dashboard |
-| [FishEye](https://github.com/Anoerak/Anoerak_P6_13072022) | A site for independent photographers |
-| [fortune_quotes](https://github.com/Anoerak/fortune_quotes) | Random quotes for your terminal |
+**Git Atlas**, a Git client built around the commit graph, for VS Code, macOS and Linux. *Going public soon.*
 
 ## `$ git shortlog --summary`
 
