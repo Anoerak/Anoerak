@@ -103,8 +103,7 @@ class Me implements Goals
 
 | Project | What it is | State |
 |---|---|---|
-| **Git Atlas** | A Git client built around the commit graph, for VS Code, macOS and Linux | going public soon |
-| **JARVIS** | A local-first, voice-enabled AI cockpit | in the workshop |
+| [Git Atlas](https://github.com/Anoerak/git-atlas) | A Git client built around the commit graph, for VS Code, macOS and Linux | going public soon |
 | [Tabliss for Safari](https://github.com/Anoerak/Tabliss_Safari_Extension) | The Tabliss new tab page as a Safari extension | public |
 | [git-companion](https://github.com/Anoerak/git-companion) | Branch and commit naming from the terminal | public |
 
